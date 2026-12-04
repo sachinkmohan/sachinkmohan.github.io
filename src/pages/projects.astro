@@ -20,12 +20,14 @@ const heading = "My Projects";
               <h3>{project.data.title}</h3>
               <p class="description">{project.data.description}</p>
               <div class="button-container">
-                <ButtonLink
-                  href={`${project.data.githubURL}`}
-                  text="View on Github"
-                  variant="secondary"
-                  target="external"
-                />
+                {project.data.githubURL && (
+                  <ButtonLink
+                    href={project.data.githubURL}
+                    text="View on Github"
+                    variant="secondary"
+                    target="external"
+                  />
+                )}
                 <ButtonLink
                   href={`${project.data.liveSiteURL}`}
                   text="View Live"

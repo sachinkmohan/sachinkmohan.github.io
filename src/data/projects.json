@@ -1,5 +1,26 @@
 [
   {
+    "title": "A Zombie Game",
+    "slug": "a-zombie-game",
+    "description": "A browser zombie game built with Claude Fable 5.2 and Claude Opus 5.5.",
+    "image": "/images/projects/azombiegame-project-cover.png",
+    "liveSiteURL": "https://azombiegame.netlify.app/"
+  },
+  {
+    "title": "Grocery App",
+    "slug": "grocery-app",
+    "description": "A shared grocery app for couples, where recurring items show up on the list automatically.",
+    "image": "/images/projects/grocery-project-cover.png",
+    "liveSiteURL": "https://grocery-de.netlify.app/"
+  },
+  {
+    "title": "Calendarology",
+    "slug": "calendarology",
+    "description": "Plan your day in blocks of time, inspired by Cal Newport's time-blocking method.",
+    "image": "/images/projects/calendarology-project-cover.png",
+    "liveSiteURL": "https://calendarology.netlify.app/"
+  },
+  {
     "title": "Sit Smart",
     "slug": "sit-smart",
     "description": "A health app focused on improving sit and standing times while coding. Built with ReactJS and TailwindCSS.",
