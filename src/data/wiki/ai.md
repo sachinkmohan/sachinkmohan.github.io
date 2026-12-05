@@ -7,6 +7,10 @@ description: References for working with AI tools, models and agents.
 
 - [Prompt engineering thread by @poteto](https://x.com/poteto/status/2126754224843473374) – A thread worth reading on how to prompt AI models and agents more effectively.
 
+## Coding with AI Agents
+
+- [Make it obvious in code, not in text, by @poteto](https://x.com/poteto/status/2128593148456898836) – Argues that loose prose in a codebase (long comments, docs, agent rule files) can make AI agents perform worse, so encode the rule in code (types, names, lint, tests) and run evals before trusting extra text.
+
 ## References
 
 - [AI Glossary by Tapas Adhikary](https://www.tapascript.io/ai/glossary) – Plain-language definitions of common AI terms, handy when a new buzzword shows up.
