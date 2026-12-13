@@ -1,6 +1,6 @@
 Last updated: 13 December 2026
 
-Hello Day is a day planner for iPhone, Android and the web. It is made by [FULL LEGAL NAME], an individual developer ("I", "me"). This policy explains what happens to your information when you use Hello Day.
+Hello Day is a day planner for iPhone, Android and the web. It is made by Sachin Kuttikattil Mohan, an individual developer ("I", "me"). This policy explains what happens to your information when you use Hello Day.
 
 ## The short version
 
