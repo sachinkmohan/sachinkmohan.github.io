@@ -43,4 +43,18 @@ const wiki = defineCollection({
   }),
 });
 
-export const collections = { project, blog, til, wiki };
+const app = defineCollection({
+  loader: glob({ pattern: "*/app.md", base: "src/data/apps" }),
+  schema: z.object({
+    slug: z.string(),
+    title: z.string(),
+    tagline: z.string().max(200),
+    order: z.number().default(100),
+    iosURL: z.string().optional(),
+    androidURL: z.string().optional(),
+    webURL: z.string().optional(),
+    privacyURL: z.string().optional(),
+  }),
+});
+
+export const collections = { project, blog, til, wiki, app };

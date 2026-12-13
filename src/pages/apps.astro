@@ -1,33 +1,32 @@
 ---
+import { getCollection } from "astro:content";
 import Section from "../components/Section.astro";
 import Layout from "../layouts/Layout.astro";
 
-const apps = [
-  {
-    title: "Hello Day",
-    description: "A day planner for iPhone, Android and the web.",
-    links: [{ text: "Privacy Policy", href: "/apps/hello-day/privacy" }],
-  },
-];
+const apps = (await getCollection("app")).sort(
+  (a, b) => a.data.order - b.data.order,
+);
 ---
 
 <Layout>
   <Section>
     <h1>Apps</h1>
 
-    <p class="text-lg mb-4">Apps I've built, with their policies.</p>
+    <p class="text-lg mb-4">Apps I've built.</p>
 
     <ul class="app-list">
       {
         apps.map((app) => (
           <li>
-            <span class="app-title">{app.title}</span>
-            <span class="app-description"> – {app.description}</span>
-            <div class="app-links">
-              {app.links.map((link) => (
-                <a href={link.href}>{link.text}</a>
-              ))}
-            </div>
+            <a class="app-title" href={`/apps/${app.data.slug}`}>
+              {app.data.title}
+            </a>
+            <span class="app-description"> – {app.data.tagline}</span>
+            {app.data.privacyURL && (
+              <div class="app-links">
+                <a href={app.data.privacyURL}>Privacy Policy</a>
+              </div>
+            )}
           </li>
         ))
       }
@@ -45,7 +44,7 @@ const apps = [
     font-size: 18px;
 
     .app-title {
-      color: var(--dark);
+      color: var(--primary);
       font-weight: 600;
     }
 
@@ -54,13 +53,11 @@ const apps = [
     }
 
     .app-links {
-      display: flex;
-      gap: 16px;
       margin-top: 4px;
+      font-size: 16px;
 
       a {
-        color: var(--primary);
-        font-weight: 500;
+        color: var(--light);
       }
     }
   }
