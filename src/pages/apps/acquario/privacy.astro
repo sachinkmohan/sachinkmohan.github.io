@@ -1,0 +1,19 @@
+---
+import Section from "../../../components/Section.astro";
+import Layout from "../../../layouts/Layout.astro";
+import Prose from "../../../components/Prose.astro";
+
+// Policy text lives in Markdown so it can be edited without touching the page.
+// Keep this page free of analytics, trackers and third-party embeds.
+const { Content } = await import("../../../data/apps/acquario/privacy.md");
+---
+
+<Layout>
+  <Section>
+    <h1>Privacy Policy for Acquario</h1>
+
+    <Prose>
+      <Content />
+    </Prose>
+  </Section>
+</Layout>
