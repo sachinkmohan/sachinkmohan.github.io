@@ -1,4 +1,4 @@
-Last updated: 23 December 2026
+Last updated: 24 December 2026
 
 Acquario is an aquarium game for iPhone and Android. It is made by Sachin Kuttikattil Mohan, an individual developer ("I", "me"). This policy explains what happens to your information when you play Acquario.
 
@@ -8,15 +8,15 @@ Acquario does not collect your data. Your tank and progress stay on your device.
 
 ## What the app stores, and where
 
-Acquario saves your game, such as your fish, coins, chapter and daily goal progress, and your music and sound settings. It also keeps the times of recent reminders. It saves them only in the app's private storage on your phone.
+Acquario saves your game, such as your fish, coins, chapter and daily goal progress, and your music and sound settings. It also keeps whether you want reminders and the times of recent ones. It saves them only in the app's private storage on your phone.
 
 None of this is sent to me or to anyone else. The app asks for no permissions such as contacts, location, camera or microphone. The only one it asks for is notifications, for the reminders described below, and you can say no. On Android, the system lists a permission to adjust audio settings, which the app uses only to play its music and sounds.
 
 ## Reminders
 
-If you allow notifications, Acquario can remind you when a litter is due or your fish are hungry. It sends at most two a day and none at night.
+If you turn on reminders and allow notifications, Acquario can remind you when a litter is due or your fish are hungry. It sends at most two a day and none at night.
 
-Your phone schedules and shows these reminders itself. They are not sent from a server, so nothing about you or your game leaves your phone. To turn them off, use your phone's notification settings for Acquario. The game works the same without them.
+Your phone schedules and shows these reminders itself. They are not sent from a server, so nothing about you or your game leaves your phone. To turn them off, use the Reminders switch on the game's home screen or your phone's notification settings for Acquario. The game works the same without them.
 
 On Android, the app also has a permission to run when the phone starts, which it uses only to keep reminders that were already scheduled.
 
