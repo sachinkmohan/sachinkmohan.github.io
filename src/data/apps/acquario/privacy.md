@@ -1,4 +1,4 @@
-Last updated: 24 December 2026
+Last updated: 27 December 2026
 
 Acquario is an aquarium game for iPhone and Android. It is made by Sachin Kuttikattil Mohan, an individual developer ("I", "me"). This policy explains what happens to your information when you play Acquario.
 
@@ -14,7 +14,7 @@ None of this is sent to me or to anyone else. The app asks for no permissions su
 
 ## Reminders
 
-If you turn on reminders and allow notifications, Acquario can remind you when a litter is due or your fish are hungry. It sends at most two a day and none at night.
+If you turn on reminders and allow notifications, Acquario can tell you when something in your tank is ready, such as a litter, a grown fish or a full harvest, or when your fish are hungry. It sends at most five a day and none at night.
 
 Your phone schedules and shows these reminders itself. They are not sent from a server, so nothing about you or your game leaves your phone. To turn them off, use the Reminders switch on the game's home screen or your phone's notification settings for Acquario. The game works the same without them.
 
